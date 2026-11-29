@@ -66,8 +66,8 @@ import {
 
 export interface RedditPostRequest {
     /**
-     * The post's link (`https://www.reddit.com/r/AskReddit/comments/1y4hcb5/…`), or a
-     * `redd.it` one.
+     * The post's link (`https://www.reddit.com/r/AskReddit/comments/1y4hcb5/…`), a
+     * `redd.it` one, or a share link (`https://www.reddit.com/r/AskReddit/s/…`).
      */
     url?: string;
     /**
@@ -100,7 +100,7 @@ export interface RedditPostCommentRepliesRequest {
 
 export interface RedditPostCommentsRequest {
     /**
-     * The post's link.
+     * The post's link, or its share link.
      */
     url?: string;
     /**
@@ -124,8 +124,8 @@ export interface RedditPostCommentsRequest {
 
 export interface RedditPostTranscriptRequest {
     /**
-     * The post's link (`https://www.reddit.com/r/AskReddit/comments/1y4hcb5/…`), or a
-     * `redd.it` one.
+     * The post's link (`https://www.reddit.com/r/AskReddit/comments/1y4hcb5/…`), a
+     * `redd.it` one, or a share link (`https://www.reddit.com/r/AskReddit/s/…`).
      */
     url?: string;
     /**
