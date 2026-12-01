@@ -678,8 +678,8 @@ export class KickApi extends runtime.BaseAPI {
     }
 
     /**
-     * A video\'s title, length, views, category, language and playlist; a clip\'s title, views, likes, who cut it, the video it is from and where, and its file. 1 credit.
-     * One video or clip with its views and a link to play it.
+     * A video\'s title, length, category, language and playlist (its views are in its channel\'s list, `profile/posts`); a clip\'s title, views, likes, who cut it and its file. 1 credit.
+     * One video or clip with its details and a link to play it.
      */
     async kickPostRaw(requestParameters: KickPostRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<ItemKickPost>> {
         const requestOptions = await this.kickPostRequestOpts(requestParameters);
@@ -689,8 +689,8 @@ export class KickApi extends runtime.BaseAPI {
     }
 
     /**
-     * A video\'s title, length, views, category, language and playlist; a clip\'s title, views, likes, who cut it, the video it is from and where, and its file. 1 credit.
-     * One video or clip with its views and a link to play it.
+     * A video\'s title, length, category, language and playlist (its views are in its channel\'s list, `profile/posts`); a clip\'s title, views, likes, who cut it and its file. 1 credit.
+     * One video or clip with its details and a link to play it.
      */
     async kickPost(requestParameters: KickPostRequest = {}, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<ItemKickPost> {
         const response = await this.kickPostRaw(requestParameters, initOverrides);
@@ -1001,7 +1001,7 @@ export class KickApi extends runtime.BaseAPI {
     }
 
     /**
-     * Its past broadcasts, newest first, with their views, length, category, language and a link to play each (an HLS playlist). Kick keeps a channel\'s broadcasts about 30 days; they come in one page. 1 credit.
+     * Its past broadcasts, newest first, with their views, length, category, language and cover; `post` gives a video\'s link to play it (an HLS playlist). Kick keeps a channel\'s broadcasts about 30 days; they come in one page. 1 credit.
      * A channel\'s videos, every one it keeps.
      */
     async kickProfilePostsRaw(requestParameters: KickProfilePostsRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<ListKickPost>> {
@@ -1012,7 +1012,7 @@ export class KickApi extends runtime.BaseAPI {
     }
 
     /**
-     * Its past broadcasts, newest first, with their views, length, category, language and a link to play each (an HLS playlist). Kick keeps a channel\'s broadcasts about 30 days; they come in one page. 1 credit.
+     * Its past broadcasts, newest first, with their views, length, category, language and cover; `post` gives a video\'s link to play it (an HLS playlist). Kick keeps a channel\'s broadcasts about 30 days; they come in one page. 1 credit.
      * A channel\'s videos, every one it keeps.
      */
     async kickProfilePosts(requestParameters: KickProfilePostsRequest = {}, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<ListKickPost> {
