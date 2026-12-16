@@ -678,7 +678,7 @@ export class KickApi extends runtime.BaseAPI {
     }
 
     /**
-     * A video\'s title, length, category, language and playlist (its views are in its channel\'s list, `profile/posts`); a clip\'s title, views, likes, who cut it and its file. 1 credit.
+     * A video\'s title, length, category, language and playlist (its views are in its channel\'s list, `profile/posts`); a clip\'s title, views, who cut it, the video it is from and where, and its file. 1 credit.
      * One video or clip with its details and a link to play it.
      */
     async kickPostRaw(requestParameters: KickPostRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<ItemKickPost>> {
@@ -689,7 +689,7 @@ export class KickApi extends runtime.BaseAPI {
     }
 
     /**
-     * A video\'s title, length, category, language and playlist (its views are in its channel\'s list, `profile/posts`); a clip\'s title, views, likes, who cut it and its file. 1 credit.
+     * A video\'s title, length, category, language and playlist (its views are in its channel\'s list, `profile/posts`); a clip\'s title, views, who cut it, the video it is from and where, and its file. 1 credit.
      * One video or clip with its details and a link to play it.
      */
     async kickPost(requestParameters: KickPostRequest = {}, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<ItemKickPost> {
@@ -942,7 +942,7 @@ export class KickApi extends runtime.BaseAPI {
     }
 
     /**
-     * Most viewed or newest first, over the last day, week, month or all time, each with its views, likes, length, who cut it, the video it is from and its file. 1 credit a page.
+     * Most viewed or newest first, over the last day, week, month or all time, each with its views, length, who cut it and its file. 1 credit a page.
      * A channel\'s clips, 20 a page.
      */
     async kickProfileClipsRaw(requestParameters: KickProfileClipsRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<ListKickPost>> {
@@ -953,7 +953,7 @@ export class KickApi extends runtime.BaseAPI {
     }
 
     /**
-     * Most viewed or newest first, over the last day, week, month or all time, each with its views, likes, length, who cut it, the video it is from and its file. 1 credit a page.
+     * Most viewed or newest first, over the last day, week, month or all time, each with its views, length, who cut it and its file. 1 credit a page.
      * A channel\'s clips, 20 a page.
      */
     async kickProfileClips(requestParameters: KickProfileClipsRequest = {}, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<ListKickPost> {

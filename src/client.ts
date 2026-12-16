@@ -737,7 +737,7 @@ export class KickEndpoints {
   }
 
   /**
-   * One video or clip with its details and a link to play it. A video's title, length, category, language and playlist (its views are in its channel's list, `profile/posts`); a clip's title, views, likes, who cut it and its file. 1 credit.
+   * One video or clip with its details and a link to play it. A video's title, length, category, language and playlist (its views are in its channel's list, `profile/posts`); a clip's title, views, who cut it, the video it is from and where, and its file. 1 credit.
    *
    * `GET /v1/kick/post`
    */
@@ -773,7 +773,7 @@ export class KickEndpoints {
   }
 
   /**
-   * A channel's clips, 20 a page. Most viewed or newest first, over the last day, week, month or all time, each with its views, likes, length, who cut it, the video it is from and its file. 1 credit a page.
+   * A channel's clips, 20 a page. Most viewed or newest first, over the last day, week, month or all time, each with its views, length, who cut it and its file. 1 credit a page.
    *
    * `GET /v1/kick/profile/clips`
    */
